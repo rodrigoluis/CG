@@ -39,6 +39,7 @@ var list = {
 				"Lathe": "html/geometriesLatheInfo",
 				"Convex": "html/geometriesConvexInfo",
             "CSG": "html/geometryCSGInfo",
+            "RMD": "html/geometryRMDInfo",            
 				"Loading External Files": "html/geometriesExternalObjectsInfo",
 			},			
 			"Textures":  {
