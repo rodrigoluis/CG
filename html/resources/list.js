@@ -27,7 +27,8 @@ var list = {
 			"Lights & Shadows":  {
 				"Types of lights": "html/lightingTypesInfo",
 				"Spotlight in Details": "html/lightingSpotlightDetailsInfo",				
-				"Light following object": "html/lightFollowObjInfo",            
+				"Light following object": "html/lightFollowObjInfo",  
+				"Hemisphere Light": "html/lightingHemisphereInfo",            
 				"Shadow Map Types":"html/shadowMapTypesInfo",			
 				"Shadow Map Viewer":"html/shadowMapViewerInfo",
 				"Shadow Update":"html/shadowUpdateInfo",				

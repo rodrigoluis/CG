@@ -285,9 +285,9 @@ export function initCanvasRenderer() {
  *
  * @param {THREE.Vector3} [initialPosition]
  */
-export function initCamera(initialPosition) {
+export function initCamera(initialPosition, near = 0.1, far = 1000) {
    var position = (initialPosition !== undefined) ? initialPosition : new THREE.Vector3(-30, 40, 30);
-   var camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 1000);
+   var camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, near, far);
    camera.position.copy(position);
    camera.lookAt(new THREE.Vector3(0, 0, 0)); // or camera.lookAt(0, 0, 0);
    //camera.up.set(0, 1, 0); // That's the default value
